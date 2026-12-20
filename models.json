@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-19",
+  "note": "רשימת הדגמים של התוכנה. עותק מעודכן מועלה למאגר העדכונים (update.github ב-version.json), והתוכנה טוענת אותו פעם ביום. retired: דגם שהוצא משימוש ← מה במקומו ('' = הדגם הכי טוב באותה רמה, או ברירת המחדל של המנוע). families: דגם חדש שעוד לא ברשימה נכנס לרמה לפי שם המשפחה שלו (גרסה חדשה יותר = הכי חזק ברמה). tiers: הרמה של כל דגם במצב האוטומטי (light = קל, normal = רגיל, strong = חזק, top = רק בבחירה ידנית), rank = עוצמה בתוך הרמה (גבוה = קודם), best = סוגי משימה שהדגם טוב בהם במיוחד (code, writing, images, general), free = פתוח במפתח Gemini חינמי.",
+  "claude": {
+    "models": [
+      { "id": "fable", "label": "Fable" },
+      { "id": "opus", "label": "Opus" },
+      { "id": "sonnet", "label": "Sonnet" },
+      { "id": "haiku", "label": "Haiku" }
+    ],
+    "retired": {},
+    "tiers": {
+      "haiku": { "tier": "light", "rank": 100 },
+      "sonnet": { "tier": "normal", "rank": 100 },
+      "opus": { "tier": "strong", "rank": 100 },
+      "fable": { "tier": "top", "rank": 100 }
+    }
+  },
+  "codex": {
+    "retired": {},
+    "families": [
+      { "match": "luna", "tier": "light" },
+      { "match": "terra", "tier": "normal", "best": ["writing", "images"] },
+      { "match": "sol", "tier": "normal" },
+      { "match": "astra", "tier": "strong" }
+    ],
+    "tiers": {
+      "gpt-6-luna": { "tier": "light", "rank": 100 },
+      "gpt-6.2-sol": { "tier": "normal", "rank": 100 },
+      "gpt-6.1-terra": { "tier": "normal", "rank": 90, "best": ["writing", "images"] },
+      "gpt-6.1-sol": { "tier": "normal", "rank": 80 },
+      "gpt-6-sol": { "tier": "normal", "rank": 60 },
+      "gpt-6.3-astra": { "tier": "strong", "rank": 100 },
+      "gpt-6.2-astra": { "tier": "strong", "rank": 80 },
+      "gpt-6-astra": { "tier": "strong", "rank": 60 }
+    }
+  },
+  "gemini": {
+    "retired": {},
+    "families": [
+      { "match": "flash-lite", "tier": "light", "free": true },
+      { "match": "flash", "tier": "normal", "free": true },
+      { "match": "pro", "tier": "strong", "free": false }
+    ],
+    "tiers": {
+      "gemini-3.5-flash-lite": { "tier": "light", "rank": 100, "free": true },
+      "gemini-3.1-flash-lite": { "tier": "light", "rank": 80, "free": true },
+      "gemini-helium": { "tier": "normal", "rank": 100, "free": true },
+      "gemini-4-hydrogen": { "tier": "normal", "rank": 80, "free": true },
+      "gemini-3.8-flash": { "tier": "normal", "rank": 70, "free": true },
+      "gemini-3.6-flash": { "tier": "normal", "rank": 60, "free": true },
+      "gemini-4-neon": { "tier": "strong", "rank": 100, "free": false },
+      "gemini-3.1-pro-preview": { "tier": "strong", "rank": 70, "free": false },
+      "gemini-4-carbon": { "tier": "top", "rank": 100, "free": false }
+    }
+  }
+}
