@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-21",
   "note": "רשימת הדגמים של התוכנה. עותק מעודכן מועלה למאגר העדכונים (update.github ב-version.json), והתוכנה טוענת אותו פעם ביום. retired: דגם שהוצא משימוש ← מה במקומו ('' = הדגם הכי טוב באותה רמה, או ברירת המחדל של המנוע). families: דגם חדש שעוד לא ברשימה נכנס לרמה לפי שם המשפחה שלו (גרסה חדשה יותר = הכי חזק ברמה). tiers: הרמה של כל דגם במצב האוטומטי (light = קל, normal = רגיל, strong = חזק, top = רק בבחירה ידנית), rank = עוצמה בתוך הרמה (גבוה = קודם), best = סוגי משימה שהדגם טוב בהם במיוחד (code, writing, images, general), free = פתוח במפתח Gemini חינמי.",
   "claude": {
     "models": [
-      { "id": "fable", "label": "Fable" },
-      { "id": "opus", "label": "Opus" },
-      { "id": "sonnet", "label": "Sonnet" },
-      { "id": "haiku", "label": "Haiku" }
+      { "id": "fable", "label": "Fable 5.2" },
+      { "id": "opus", "label": "Opus 5.5" },
+      { "id": "sonnet", "label": "Sonnet 5.5" },
+      { "id": "haiku", "label": "Haiku 5.5" }
     ],
     "retired": {},
     "tiers": {
